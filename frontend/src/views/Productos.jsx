@@ -1,0 +1,2 @@
+import Header from '../components/Header';import Footer from '../components/Footer';import CatalogoDesdeApi from '../components/CatalogoDesdeApi';
+export default function Productos(){return <div className="d-flex flex-column min-vh-100"><Header/><main className="container flex-fill py-4"><h2 style={{color:'#012F87'}}>Cilindros de gas disponibles</h2><p>Selecciona el tamaño que necesitas y agrégalo a tu pedido. El stock y el precio se revisan en el servidor al confirmar.</p><CatalogoDesdeApi/></main><Footer/></div>}
